@@ -68,5 +68,19 @@
     </section>
   </main>
   <footer class="site-footer"><div class="wrap footer-inner"><span>Jingbo Li <span class="chinese" lang="zh-Hans">李静波</span></span><a href="contact.html">Contact</a></div></footer>
+<!-- Cloudflare Web Analytics -->
+<script id="cloudflare-web-analytics-loader">
+  (() => {
+    if (window.location.origin !== "https://lijingbo.com" ||
+        document.querySelector("script[data-cf-beacon]")) return;
+
+    const beacon = document.createElement("script");
+    beacon.type = "module";
+    beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    beacon.setAttribute("data-cf-beacon", '{"token": "b410c39566734d5aaf2c8aff24c19c7d"}');
+    document.body.append(beacon);
+  })();
+</script>
+<!-- End Cloudflare Web Analytics -->
 </body>
 </html>
